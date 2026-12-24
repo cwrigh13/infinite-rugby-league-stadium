@@ -32,4 +32,4 @@ Hosted on Vercel: [infinite-rugby-league.vercel.app](https://infinite-rugby-leag
 
 ## Credits
 
-Built with Claude. Fonts: IBM Plex Mono, Bebas Neue, Share Tech Mono (loaded from Google Fonts, the only external resource).
+Built by [Court Laszlo Wright](https://www.cwrigh13.com/) with Claude. Fonts: IBM Plex Mono, Bebas Neue, Share Tech Mono (loaded from Google Fonts, the only external resource).
